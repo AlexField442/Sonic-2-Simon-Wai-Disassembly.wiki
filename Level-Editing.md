@@ -6,6 +6,8 @@ At this point, _Sonic 2_ still uses the same layout engine as _Sonic 1_, meaning
 * After that is a simple string of values that represent every individual chunk (128x128 region); with the above code, to produce the intended result, you'd follow that up with a string of 12 hex values (e.g. **00 01 02 03 04 05 06 07 08 09 0A 0B**), which loads all the chunks wanted.
 * Uncompressed in data, with separate foreground and background data.
 
+Of note, the prototype will, by default, repeat the level data once it ends when it loads the it into RAM, which is done to prevent backgrounds from degrading the further the player progresses through the level (e.g. Hidden Palace).
+
 The final game drastically changed the system, likely for space optimization; the header system is gone, meaning each layout file has to be 8192 bytes (128 bytes dedicated to one of the 32 rows, as well as foreground/background data being interleaved with each other every row). However, to make up for it, each stage is compressed with Kosinski, meaning repeating data can easily be shrunk down and result in a smaller file size.
 
 ## Object Editing
