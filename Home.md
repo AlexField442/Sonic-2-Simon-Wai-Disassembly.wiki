@@ -1,1 +1,1 @@
-Welcome to the Sonic-2-Simon-Wai-Disassembly wiki!
+Welcome to the Simon Wai dissassembly wiki! Here will be where you'll find documentation on hacking (SonLVL and hexadecimal) and other bits of useful information.
