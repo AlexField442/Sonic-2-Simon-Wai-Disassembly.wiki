@@ -1,4 +1,4 @@
-Generally, you should be using MainMemory's program [SonLVL](http://info.sonicretro.org/SonLVL) for level editing, as INI files are packed within the disassembly and allow near-complete editing of every level (excluding, currently, objects for Dust Hill and Chemical Plant). However, in the off chance you aren't able to use the tool (e.g. not using Microsoft Windows or are unable to use the latest .NET version), you can refer to here for hex editing.
+Generally, you should be using MainMemory's program [SonLVL](http://info.sonicretro.org/SonLVL) for level editing, as INI files are packed within the disassembly and allow near-complete editing of every level. However, in the off chance you aren't able to use the tool (e.g. not using Microsoft Windows or are unable to use the latest .NET version), you can refer to here for hex editing.
 
 ## Layout Editing
 At this point, _Sonic 2_ still uses the same layout engine as _Sonic 1_, meaning much of the principle regarding it is the same.
