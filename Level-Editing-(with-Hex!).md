@@ -12,3 +12,8 @@ The final game drastically changed the system, likely for space optimization; th
 
 ## Object Editing
 ## Ring Editing
+The ring coding by this point nearly matches the final game, barring the missing "perfect" feature (in which the game rewards you 50,000 points for collecting all the rings in an act); as a result, the format is the same as the final, and is as follows:
+* Each set of rings are represented via four bytes; the first two are dedicated to the X position, and the third and fourth are dedicated to both the ring "set" (bit 1), and the Y position (bits 2-4).
+* Every file MUST end with **FF FF 00 00** to prevent the ring manager from overflowing into further ring data.
+
+Each level can, at most, support up to 255 rings (obviously not including ring monitors or rings dropped when hit). Although not related to the format, the rings object (Obj25) still has some leftover spawning code from _Sonic 1_, despite being now useless.
