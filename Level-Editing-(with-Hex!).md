@@ -15,7 +15,9 @@ The object format by this point is identical to the first game, and as a result 
 * The first two bytes are reserved for the object's X position in the level.
 * The next two bytes, broken down in bits, have the format AB00 YYYY YYYY YYYY, where A is the vertical flip flag, B is the horizontal flip flag and YYYY YYYY YYYY is the Y position of the object.
 * The fifth byte is the object's ID, with the most significant bit if set indicating that the object should be assigned an entry on the object respawn table (hence why the game only supports objects up to **7F**).
-* The sixth byte is the object's "subtype"; not all objects have subtypes.
+* The sixth byte is the object's "subtype" in the SST (value **28**); not all objects have subtypes, so by default, this should be set to **00**.
+
+The final game slightly altered the format, changing bytes **03** and **04** to include the respawn entry bit rather than having byte **05** include it; this allows it to access the entire object table, rather than half of it. Up to 255 objects can be placed within a level at once; note that at the end of every set of object data are the bytes **FF00 0000 0000**, which is done to prevent the game from reading past it. This is handled in the main ASM file, under the name "ObjectLayoutBoundary".
 
 ## Ring Editing
 The ring coding by this point nearly matches the final game, barring the missing "perfect" feature (in which the game rewards you 50,000 points for collecting all the rings in an act); as a result, the format is the same as the final, and is as follows:
