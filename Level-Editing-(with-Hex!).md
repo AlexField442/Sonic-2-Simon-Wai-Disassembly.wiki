@@ -11,7 +11,7 @@ Of note, the prototype will, by default, repeat the level data once it ends when
 The final game drastically changed the system, likely for space optimization; the header system is gone, meaning each layout file has to be 8192 bytes (128 bytes dedicated to one of the 32 rows, as well as foreground/background data being interleaved with each other every row). However, to make up for it, each stage is compressed with Kosinski, meaning repeating data can easily be shrunk down and result in a smaller file size.
 
 ## Object Editing
-The object format by this point is identical to the first game, and as a result can only have objects up to **7F** placed within the level; each object takes up six bytes, which are as follows:
+The object format by this point is identical to the first game, and as a result can only have objects up to ID **7F** placed within the level; each object takes up six bytes, which are as follows:
 * The first two bytes are reserved for the object's X position in the level.
 * The next two bytes, broken down in bits, have the format AB00 YYYY YYYY YYYY, where A is the vertical flip flag, B is the horizontal flip flag and YYYY YYYY YYYY is the Y position of the object.
 * The fifth byte is the object's ID, with the most significant bit if set indicating that the object should be assigned an entry on the object respawn table (hence why the game only supports objects up to **7F**).
